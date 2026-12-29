@@ -1,8 +1,8 @@
-# Nino 027 CLEAN для L55M5-5ARU · предварительный выпуск
+# Xiaomi Mi LED TV 4S 55″ (L55M5-5ARU) — Android TV 11 · 027 CLEAN
 
-Android 11, LineageOS 18.1, ARM. Требуются nino, m7322 и заводская основа PI.5925.
+**Предварительный выпуск `v027-clean`** для Xiaomi Mi LED TV 4S 55″ UHD 4K (L55M5-5ARU). Система — Android TV 11 на базе LineageOS 18.1. Требуются `nino`, `m7322` и заводская основа PI.5925.
 
-**Внимание! Установка полностью очищает приложения, учётные записи и локальные файлы.** Сначала подготовьте возврат к PI.5925. [Установка и возврат на PI.5925](https://github.com/grablya95/nino-l55m5-5aru/blob/v027-clean/README.md) · [Проверка функций](https://github.com/grablya95/nino-l55m5-5aru/blob/v027-clean/CHECKLIST.md)
+**Внимание! Установка полностью очищает приложения, учётные записи и локальные файлы.** Сначала подготовьте возврат к PI.5925. [Установка и возврат на PI.5925](https://github.com/grablya95/Xiaomi-Mi-LED-TV-4S-55-L55M5-5ARU-Android-TV-11-027-CLEAN/blob/main/README.md) · [Проверка функций](https://github.com/grablya95/Xiaomi-Mi-LED-TV-4S-55-L55M5-5ARU-Android-TV-11-027-CLEAN/blob/main/CHECKLIST.md)
 
 - Исправлено получение видеосигнала HDMI. Системная служба MediaTek HardwareManagerService входит в установщик.
 - Убран второй звуковой поток для динамиков при просмотре HDMI. Кнопки громкости и Mute управляют аудиодрайвером.
@@ -11,7 +11,7 @@ Android 11, LineageOS 18.1, ARM. Требуются nino, m7322 и заводс�
 
 Работа исправлений HDMI 3 и звука подтверждена на 026 после установки этих компонентов и перезапуска. Для чистого образа 027 выполнены проверки на ПК. Первый аппаратный запуск 027 ещё не подтверждён. Для AVB используется открытый тестовый ключ.
 
-Файл `Nino-L55M5-5ARU-Android11-027-CLEAN.bin` занимает 880 971 808 байт. На USB он должен называться `MiTVUpgrade_6886.bin`.
+Файл `Xiaomi-Mi-LED-TV-4S-55-L55M5-5ARU-Android-TV-11-027-CLEAN.bin` занимает 880 971 808 байт. На USB он должен называться `MiTVUpgrade_6886.bin`.
 
 ```text
 SHA-256  6d7a493cb7c4eef559b8abdba839cc97bdea1a86d2a7ca8b5c28992d77d1462f

@@ -30,7 +30,7 @@ def check(path):
         expected=b'12345678'+struct.pack('<II',zlib.crc32(header),crc)+header[:16]
         if end!=expected:
             raise SystemExit("Invalid MStar CRC. Do not flash.")
-    print("OK 027 CLEAN | L55M5-5ARU nino m7322 | requires PI.5925 base")
+    print("OK | Xiaomi Mi LED TV 4S 55 (L55M5-5ARU) | Android TV 11 | 027 CLEAN | nino m7322 | PI.5925")
     print("SHA-256",SHA256)
     print("WARNING: erases userdata and cache. File verified only. Check hardware separately.")
 

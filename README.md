@@ -1,15 +1,17 @@
-# Nino 027 CLEAN · Android TV 11
+# Xiaomi Mi LED TV 4S 55″ (L55M5-5ARU) — Android TV 11 · 027 CLEAN
 
-Неофициальный порт для **Xiaomi Mi LED TV 4S 55″ L55M5-5ARU**. Сборка `v027-clean` для предварительного тестирования. Основа — LineageOS 18.1 для ARM и штатные аппаратные компоненты Xiaomi PI.5925.
+**Неофициальная прошивка для Xiaomi Mi LED TV 4S 55″ UHD 4K** на базе LineageOS 18.1. Предварительный выпуск [`v027-clean`](https://github.com/grablya95/Xiaomi-Mi-LED-TV-4S-55-L55M5-5ARU-Android-TV-11-027-CLEAN/releases/tag/v027-clean) для платформы `nino` / `m7322` с заводской системой PI.5925.
 
 > **Установка стирает приложения, аккаунты, файлы во внутренней памяти, настройки сети и привязки пульта.** Предварительно сохраните нужные данные. Чистая загрузка именно 027 на реальном устройстве ещё не подтверждена. Устанавливайте только при наличии подходящего способа возврата к PI.5925.
 
 | Что сверить до установки | Требование |
 | --- | --- |
-| Модель на задней наклейке | L55M5-5ARU, 55″ |
+| Телевизор | Xiaomi Mi LED TV 4S 55″ UHD 4K |
+| Модель на задней наклейке | `L55M5-5ARU` |
+| Прошивка | Android TV 11 · LineageOS 18.1 · 027 CLEAN |
 | Устройство и платформа | `nino`, `m7322` |
 | Заводская основа | `Xiaomi/nino/nino:9/PI/5925:user/release-keys` |
-| Файл выпуска | `Nino-L55M5-5ARU-Android11-027-CLEAN.bin` |
+| Файл выпуска | `Xiaomi-Mi-LED-TV-4S-55-L55M5-5ARU-Android-TV-11-027-CLEAN.bin` |
 | Размер | 880 971 808 байт |
 | Имя на флешке FAT32 | `MiTVUpgrade_6886.bin` |
 
@@ -26,18 +28,18 @@
 
 ## Загрузка и проверка
 
-[Скачать прошивку 027 CLEAN](https://github.com/grablya95/nino-l55m5-5aru/releases/download/v027-clean/Nino-L55M5-5ARU-Android11-027-CLEAN.bin) · [Контрольная сумма](https://github.com/grablya95/nino-l55m5-5aru/releases/download/v027-clean/SHA256SUMS.txt) · [Описание выпуска](https://github.com/grablya95/nino-l55m5-5aru/releases/tag/v027-clean)
+[Скачать BIN для Xiaomi Mi TV 4S 55″ · Android TV 11 · 027 CLEAN](https://github.com/grablya95/Xiaomi-Mi-LED-TV-4S-55-L55M5-5ARU-Android-TV-11-027-CLEAN/releases/download/v027-clean/Xiaomi-Mi-LED-TV-4S-55-L55M5-5ARU-Android-TV-11-027-CLEAN.bin) · [Контрольная сумма](https://github.com/grablya95/Xiaomi-Mi-LED-TV-4S-55-L55M5-5ARU-Android-TV-11-027-CLEAN/releases/download/v027-clean/SHA256SUMS.txt) · [Описание выпуска](https://github.com/grablya95/Xiaomi-Mi-LED-TV-4S-55-L55M5-5ARU-Android-TV-11-027-CLEAN/releases/tag/v027-clean)
 
 Для установки нужен файл BIN. ZIP из меню Code содержит только материалы проекта.
 
 ```text
-6d7a493cb7c4eef559b8abdba839cc97bdea1a86d2a7ca8b5c28992d77d1462f  Nino-L55M5-5ARU-Android11-027-CLEAN.bin
+6d7a493cb7c4eef559b8abdba839cc97bdea1a86d2a7ca8b5c28992d77d1462f  Xiaomi-Mi-LED-TV-4S-55-L55M5-5ARU-Android-TV-11-027-CLEAN.bin
 ```
 
 В PowerShell из папки с файлом можно выполнить следующую команду.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Nino-L55M5-5ARU-Android11-027-CLEAN.bin
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Xiaomi-Mi-LED-TV-4S-55-L55M5-5ARU-Android-TV-11-027-CLEAN.bin
 ```
 
 Дополнительно доступна проверка SHA-256, размера и обеих CRC скриптом `python verify.py ПУТЬ_К_BIN`. Скрипт только читает файл. Проверку следует повторить для копии на USB. При любом отличии остановитесь.
@@ -54,7 +56,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Nino-L55M5-5ARU-Android11-027-CLEA
 
 ## Что проверено
 
-На одном L55M5-5ARU с базой 026 и точно этими версиями двух пакетов проверены HDMI 3 с PlayStation 5, один звуковой поток, кнопки громкости и отключение звука после перезапуска. Для 027 на ПК проверены файловая система, права, метки SELinux изменённых путей, подписи приложений для Android 11, AVB, CRC, распаковка и содержимое USB-команд. [Отчёт](evidence/Nino-L55M5-5ARU-Android11-027-CLEAN.verification.json) и [схема записи](evidence/Nino-L55M5-5ARU-Android11-027-CLEAN.header.txt) включены.
+На одном L55M5-5ARU с базой 026 и точно этими версиями двух пакетов проверены HDMI 3 с PlayStation 5, один звуковой поток, кнопки громкости и отключение звука после перезапуска. Для 027 на ПК проверены файловая система, права, метки SELinux изменённых путей, подписи приложений для Android 11, AVB, CRC, распаковка и содержимое USB-команд. [Отчёт](evidence/Xiaomi-Mi-LED-TV-4S-55-L55M5-5ARU-Android-TV-11-027-CLEAN.verification.json) и [схема записи](evidence/Xiaomi-Mi-LED-TV-4S-55-L55M5-5ARU-Android-TV-11-027-CLEAN.header.txt) включены.
 
 Пока требуют проверки первый запуск 027, HDMI 1 и 2, ноутбук, CEC, ARC, Bluetooth-аудио и другие ревизии. Нет подтверждения сертификации Google, DRM, входа в аккаунт, WPA3-only или совместимости всех USB-устройств. Используется публичный тестовый ключ AVB. Проверенная структура и подпись не гарантируют происхождение образа. Не используйте эту экспериментальную сборку для хранения секретов.
 

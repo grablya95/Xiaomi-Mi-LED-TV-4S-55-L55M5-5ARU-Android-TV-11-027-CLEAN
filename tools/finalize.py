@@ -5,7 +5,7 @@ import avbtool as av
 from edit_system import APKS, INIT, require, avb, run, sha
 from mstar_usb import make, verify
 
-NAME='Nino-L55M5-5ARU-Android11-027-CLEAN'
+NAME='Xiaomi-Mi-LED-TV-4S-55-L55M5-5ARU-Android-TV-11-027-CLEAN'
 KEY='testkey_rsa4096.pem'
 def parse(path):
     i=av.ImageHandler(path, read_only=True)
