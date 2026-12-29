@@ -1,0 +1,63 @@
+# MSTAR FIRMWARE. Nino USB tools
+# L55M5-5ARU / nino / m7322 only
+# Nino Android 11 build 027 CLEAN / PI.5925 vendor only
+# system
+mmc erase.p system
+filepartload 0x50000000 $(UpgradeImage) 0x4000 0x24cf52b
+mmc unlzo 0x50000000 0x24cf52b system
+filepartload 0x50000000 $(UpgradeImage) 0x24d4000 0x1d14577
+mmc unlzo.cont 0x50000000 0x1d14577 system
+filepartload 0x50000000 $(UpgradeImage) 0x41e9000 0x1e49590
+mmc unlzo.cont 0x50000000 0x1e49590 system
+filepartload 0x50000000 $(UpgradeImage) 0x6033000 0x1d8ceed
+mmc unlzo.cont 0x50000000 0x1d8ceed system
+filepartload 0x50000000 $(UpgradeImage) 0x7dc0000 0x210fd20
+mmc unlzo.cont 0x50000000 0x210fd20 system
+filepartload 0x50000000 $(UpgradeImage) 0x9ed0000 0x215ed3e
+mmc unlzo.cont 0x50000000 0x215ed3e system
+filepartload 0x50000000 $(UpgradeImage) 0xc02f000 0x320b4be
+mmc unlzo.cont 0x50000000 0x320b4be system
+filepartload 0x50000000 $(UpgradeImage) 0xf23b000 0x2b327bc
+mmc unlzo.cont 0x50000000 0x2b327bc system
+filepartload 0x50000000 $(UpgradeImage) 0x11d6e000 0x23c9fdd
+mmc unlzo.cont 0x50000000 0x23c9fdd system
+filepartload 0x50000000 $(UpgradeImage) 0x14138000 0x198716c
+mmc unlzo.cont 0x50000000 0x198716c system
+filepartload 0x50000000 $(UpgradeImage) 0x15ac0000 0x2a7413c
+mmc unlzo.cont 0x50000000 0x2a7413c system
+filepartload 0x50000000 $(UpgradeImage) 0x18535000 0x2b4100f
+mmc unlzo.cont 0x50000000 0x2b4100f system
+filepartload 0x50000000 $(UpgradeImage) 0x1b077000 0x2dc0cef
+mmc unlzo.cont 0x50000000 0x2dc0cef system
+filepartload 0x50000000 $(UpgradeImage) 0x1de38000 0x27308ce
+mmc unlzo.cont 0x50000000 0x27308ce system
+filepartload 0x50000000 $(UpgradeImage) 0x20569000 0x33a924e
+mmc unlzo.cont 0x50000000 0x33a924e system
+filepartload 0x50000000 $(UpgradeImage) 0x23913000 0x1b4b233
+mmc unlzo.cont 0x50000000 0x1b4b233 system
+filepartload 0x50000000 $(UpgradeImage) 0x2545f000 0x257dd44
+mmc unlzo.cont 0x50000000 0x257dd44 system
+filepartload 0x50000000 $(UpgradeImage) 0x279dd000 0x17c7159
+mmc unlzo.cont 0x50000000 0x17c7159 system
+filepartload 0x50000000 $(UpgradeImage) 0x291a5000 0x2310fea
+mmc unlzo.cont 0x50000000 0x2310fea system
+filepartload 0x50000000 $(UpgradeImage) 0x2b4b6000 0x216ccd9
+mmc unlzo.cont 0x50000000 0x216ccd9 system
+filepartload 0x50000000 $(UpgradeImage) 0x2d623000 0x2331a4c
+mmc unlzo.cont 0x50000000 0x2331a4c system
+filepartload 0x50000000 $(UpgradeImage) 0x2f955000 0x22c98dc
+mmc unlzo.cont 0x50000000 0x22c98dc system
+filepartload 0x50000000 $(UpgradeImage) 0x31c1f000 0x217ade3
+mmc unlzo.cont 0x50000000 0x217ade3 system
+filepartload 0x50000000 $(UpgradeImage) 0x33d9a000 0xa8c540
+mmc unlzo.cont 0x50000000 0xa8c540 system
+# vbmeta
+filepartload 0x50000000 $(UpgradeImage) 0x34827000 0x2000
+mmc erase.p vbmeta
+mmc write.p 0x50000000 vbmeta 0x2000
+# clean install: erases ALL user accounts, apps and local files. No automatic restoration.
+mmc erase.p userdata
+mmc erase.p cache
+setenv MstarUpgrade_complete 1
+saveenv
+% <- this is end of file symbol

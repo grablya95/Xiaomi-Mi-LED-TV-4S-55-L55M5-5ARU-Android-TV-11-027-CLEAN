@@ -1,0 +1,198 @@
+{
+  "device": "nino",
+  "label_model": "L55M5-5ARU",
+  "kind": "android11",
+  "hardware_tested": false,
+  "changes_verification_settings": false,
+  "segments": [
+    {
+      "offset": 16384,
+      "size": 38597931,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 38617088,
+      "size": 30492023,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 69111808,
+      "size": 31757712,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 100872192,
+      "size": 30985965,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 131858432,
+      "size": 34667808,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 166526976,
+      "size": 34991422,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 201519104,
+      "size": 52475070,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 253997056,
+      "size": 45295548,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 299294720,
+      "size": 37527517,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 336822272,
+      "size": 26767724,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 363593728,
+      "size": 44515644,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 408113152,
+      "size": 45355023,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 453472256,
+      "size": 47975663,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 501448704,
+      "size": 41093326,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 542543872,
+      "size": 54170190,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 596717568,
+      "size": 28619315,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 625340416,
+      "size": 39312708,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 664653824,
+      "size": 24932697,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 689590272,
+      "size": 36769770,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 726360064,
+      "size": 35048665,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 761409536,
+      "size": 36903500,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 798314496,
+      "size": 36477148,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 834793472,
+      "size": 35106275,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 67108864
+    },
+    {
+      "offset": 869900288,
+      "size": 11060544,
+      "partition": "system",
+      "encoding": "lzop",
+      "unpacked_size": 29360128
+    },
+    {
+      "offset": 880963584,
+      "size": 8192,
+      "partition": "vbmeta",
+      "encoding": "raw",
+      "unpacked_size": 8192
+    }
+  ],
+  "write_partitions": [
+    "system",
+    "vbmeta"
+  ],
+  "erase_partitions": [
+    "system",
+    "vbmeta",
+    "userdata",
+    "cache"
+  ],
+  "system_sha256": "c0e525692bb11e92623d08175b6d5f0215db43261c26e8b21c3540ea8622a9a6",
+  "vbmeta_sha256": "57421b5c4b8900586474c6879a65dd3ba7587c4a714ff5ce7525a2663039f2c5",
+  "bytes": 880971808,
+  "sha256": "6d7a493cb7c4eef559b8abdba839cc97bdea1a86d2a7ca8b5c28992d77d1462f"
+}

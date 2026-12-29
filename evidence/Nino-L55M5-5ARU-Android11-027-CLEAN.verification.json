@@ -1,0 +1,32 @@
+{
+  "kind": "android11",
+  "header_crc_valid": true,
+  "payload_crc_valid": true,
+  "all_partition_round_trips_match": true,
+  "script_scope_checked": true,
+  "sha256": "6d7a493cb7c4eef559b8abdba839cc97bdea1a86d2a7ca8b5c28992d77d1462f",
+  "bytes": 880971808,
+  "unpacked_bytes": {
+    "system": 1572864000,
+    "vbmeta": 8192
+  },
+  "hardware_tested": false,
+  "version": "027 CLEAN",
+  "android": 11,
+  "model": "L55M5-5ARU",
+  "codename": "nino",
+  "soc": "m7322",
+  "base_vendor": "Xiaomi/nino/nino:9/PI/5925:user/release-keys",
+  "system_apk_sha256": {
+    "/system/priv-app/MtkTvInput/MtkTvInput.apk": "ea3ffe07d39a6aeb3a70b98be6d1bd1d422bb46f9655f603621c1e7671af730a",
+    "/system/app/Arbitratorservice/Arbitratorservice.apk": "c6e1f5085e5fc4a72ce04de287af0bd1bd600481bf0d1dd054b9d9c93e9959b4"
+  },
+  "init_sha256": "29671bc4311563459a587e1e9c5c768550273dd83d00c0a096d62bc8666c3ab1",
+  "system_avb_verified": true,
+  "vbmeta_verified": true,
+  "stock_boot_recovery_vendor_chain_descriptors_unchanged": true,
+  "stock_dtbo_verified": true,
+  "avb_flags": 0,
+  "development_key": true,
+  "ext4_checked": true
+}

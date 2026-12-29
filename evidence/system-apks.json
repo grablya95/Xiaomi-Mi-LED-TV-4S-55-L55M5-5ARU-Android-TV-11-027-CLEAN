@@ -1,0 +1,582 @@
+[
+  {
+    "package": "com.google.android.ext.services",
+    "path": "/system/apex/com.android.extservices.gms/priv-app/GoogleExtServices/GoogleExtServices-armeabi_v7a.apk",
+    "sha256": "be562a41948ab1ed07803ef5d16fed212e9c3381635e79627d69cb84c16b0fb9"
+  },
+  {
+    "package": "com.google.android.ext.services",
+    "path": "/system/apex/com.android.extservices.gms/priv-app/GoogleExtServices/GoogleExtServices-hdpi.apk",
+    "sha256": "59c8cadafa2b81a19f149d055382321e5c910b356e5c712afbdbeaec80372df5"
+  },
+  {
+    "package": "com.google.android.ext.services",
+    "path": "/system/apex/com.android.extservices.gms/priv-app/GoogleExtServices/GoogleExtServices-ldpi.apk",
+    "sha256": "a62e8f8d1cd3b3238348aa85bc77b08a49a965f632f5172bdc7ddfa51035f0b9"
+  },
+  {
+    "package": "com.google.android.ext.services",
+    "path": "/system/apex/com.android.extservices.gms/priv-app/GoogleExtServices/GoogleExtServices-mdpi.apk",
+    "sha256": "8276a7384ec04d5714f7c36a308d06ba4649f4f329664441180fc021ddfe645b"
+  },
+  {
+    "package": "com.google.android.ext.services",
+    "path": "/system/apex/com.android.extservices.gms/priv-app/GoogleExtServices/GoogleExtServices-tvdpi.apk",
+    "sha256": "6570b13b3ac26da25b129f001288d1b59dd71446d3587f322787b7ce4d3fe723"
+  },
+  {
+    "package": "com.google.android.ext.services",
+    "path": "/system/apex/com.android.extservices.gms/priv-app/GoogleExtServices/GoogleExtServices-xhdpi.apk",
+    "sha256": "eae1b394c4445fb7504682f9a28b7a9ad0e5b74afa774ee42796a10480b694f2"
+  },
+  {
+    "package": "com.google.android.ext.services",
+    "path": "/system/apex/com.android.extservices.gms/priv-app/GoogleExtServices/GoogleExtServices-xxhdpi.apk",
+    "sha256": "8f13383ceb7f45678e079cf992d98857f560aabc939a630a3b663440b2e684f3"
+  },
+  {
+    "package": "com.google.android.ext.services",
+    "path": "/system/apex/com.android.extservices.gms/priv-app/GoogleExtServices/GoogleExtServices-xxxhdpi.apk",
+    "sha256": "b27e1883bf3104b6b360a74240fed5c073ef6eb65d0242f80af176dffea0bd9f"
+  },
+  {
+    "package": "com.google.android.ext.services",
+    "path": "/system/apex/com.android.extservices.gms/priv-app/GoogleExtServices/GoogleExtServices.apk",
+    "sha256": "e2bc2710310975f565da02c8f570c8055f8db8bae868cf7fdb82424ab9423aae"
+  },
+  {
+    "package": "com.android.providers.media.module",
+    "path": "/system/apex/com.android.mediaprovider/priv-app/MediaProvider/MediaProvider.apk",
+    "sha256": "f40f39201c84057223763085dd95056cd4bfa9717bdbe2101dd660b2e585d9b6"
+  },
+  {
+    "package": "com.google.android.permissioncontroller",
+    "path": "/system/apex/com.android.permission.gms/priv-app/GooglePermissionController/GooglePermissionController-hdpi.apk",
+    "sha256": "bccb48edcfcfd97ec3fe2d988a6cd743ec363fd7011224e9e24889a1ecf7d322"
+  },
+  {
+    "package": "com.google.android.permissioncontroller",
+    "path": "/system/apex/com.android.permission.gms/priv-app/GooglePermissionController/GooglePermissionController-ldpi.apk",
+    "sha256": "311fe7a5c5ef4a14d54fc16a6441601d8aba7be17c68a135eb981c3599f6ddce"
+  },
+  {
+    "package": "com.google.android.permissioncontroller",
+    "path": "/system/apex/com.android.permission.gms/priv-app/GooglePermissionController/GooglePermissionController-mdpi.apk",
+    "sha256": "3de655d5e36c7c2e42765b975195d79cb7caf7e4652c835bbe7e9571694ad5be"
+  },
+  {
+    "package": "com.google.android.permissioncontroller",
+    "path": "/system/apex/com.android.permission.gms/priv-app/GooglePermissionController/GooglePermissionController-tvdpi.apk",
+    "sha256": "916fcf8bfaf545bab4e29f23d3c37293c5e879dfaed4a3135f221ba789fb1c2e"
+  },
+  {
+    "package": "com.google.android.permissioncontroller",
+    "path": "/system/apex/com.android.permission.gms/priv-app/GooglePermissionController/GooglePermissionController-xhdpi.apk",
+    "sha256": "d0b7f1d8a16e52100cebd6d16d3ac05ce3f8a0fa53251913e223e65bfd10a038"
+  },
+  {
+    "package": "com.google.android.permissioncontroller",
+    "path": "/system/apex/com.android.permission.gms/priv-app/GooglePermissionController/GooglePermissionController-xxhdpi.apk",
+    "sha256": "2e46d90c3673240dc06a1c7c7470780064d70d8b0dcaa10e521f6acf6f2e138b"
+  },
+  {
+    "package": "com.google.android.permissioncontroller",
+    "path": "/system/apex/com.android.permission.gms/priv-app/GooglePermissionController/GooglePermissionController-xxxhdpi.apk",
+    "sha256": "ac8b5141c9296975ff95b624c839339d593c54c5993d5b0c5ed2e0ef5eadf875"
+  },
+  {
+    "package": "com.google.android.permissioncontroller",
+    "path": "/system/apex/com.android.permission.gms/priv-app/GooglePermissionController/GooglePermissionController.apk",
+    "sha256": "052d19dd0a80c04d712cbd156049dbf4f7fa740c47fec8cf41c7df3a6b3b711f"
+  },
+  {
+    "package": "com.android.networkstack.tethering.inprocess",
+    "path": "/system/apex/com.android.tethering.inprocess/priv-app/InProcessTethering/InProcessTethering.apk",
+    "sha256": "131157621511c8e41f62361392398890941ce5827ad43951a8890b8b4ac2a455"
+  },
+  {
+    "package": "com.android.hotspot2.osulogin",
+    "path": "/system/apex/com.android.wifi/app/OsuLogin/OsuLogin.apk",
+    "sha256": "898283b14b9fc048bcaa0fa96cd9eb701e73a65a2adc316c2af4fe3146fc3348"
+  },
+  {
+    "package": "com.android.wifi.resources",
+    "path": "/system/apex/com.android.wifi/priv-app/ServiceWifiResources/ServiceWifiResources.apk",
+    "sha256": "1170c24be6d8b60a27eb14fd4b13e7f4da363ca89b0c0557a1edc44d147f5ed2"
+  },
+  {
+    "package": "com.mediatek.tvinputservice.arbitratorservice",
+    "path": "/system/app/Arbitratorservice/Arbitratorservice.apk",
+    "sha256": "c6e1f5085e5fc4a72ce04de287af0bd1bd600481bf0d1dd054b9d9c93e9959b4"
+  },
+  {
+    "package": "com.android.dreams.basic",
+    "path": "/system/app/BasicDreams/BasicDreams.apk",
+    "sha256": "91842ae15a8b51157277e65187e65b0f87cc1f2f8a084a4e389717a36b09d620"
+  },
+  {
+    "package": "com.android.bluetooth",
+    "path": "/system/app/Bluetooth/Bluetooth.apk",
+    "sha256": "8a6412296c0c5a80ad484a126e4c3ee0ea6259ef3569002a1812116bbb60157e"
+  },
+  {
+    "package": "com.android.certinstaller",
+    "path": "/system/app/CertInstaller/CertInstaller.apk",
+    "sha256": "dcaa3abe8c205370cf7aea7a4a75b634b1bd0c213bb455465c821a9ab0a6d10f"
+  },
+  {
+    "package": "com.android.companiondevicemanager",
+    "path": "/system/app/CompanionDeviceManager/CompanionDeviceManager.apk",
+    "sha256": "51506d5b4f5e3bb80a537e3a995baef370e4c94605e6bc26aa3d99f46674d3a5"
+  },
+  {
+    "package": "com.google.android.ext.shared",
+    "path": "/system/app/GoogleExtShared/GoogleExtShared.apk",
+    "sha256": "c8ffaccb349013fa92cb2573879678e3ffcaffc8f9d9ba0f4a4b04ca710f3f8c"
+  },
+  {
+    "package": "com.android.htmlviewer",
+    "path": "/system/app/HTMLViewer/HTMLViewer.apk",
+    "sha256": "b7e60555490e5b1e6d32dc6f1e68435d19036a2f6dbd145c44b771cdac132dbd"
+  },
+  {
+    "package": "com.android.keychain",
+    "path": "/system/app/KeyChain/KeyChain.apk",
+    "sha256": "e0f666c8a14bd98c2a86686a049c2ce8ec2d4e5cb50eb904bb4f3d8d55fde341"
+  },
+  {
+    "package": "com.android.inputmethod.leanback",
+    "path": "/system/app/LeanbackIME/LeanbackIME.apk",
+    "sha256": "e405bb0e83a906b6004d1e4dd62c54b23b6f3912df329073f5f88076f27db9b0"
+  },
+  {
+    "package": "com.android.pacprocessor",
+    "path": "/system/app/PacProcessor/PacProcessor.apk",
+    "sha256": "218b9d076f459c52f9a5d4422f67149fa4ab42ec074555be68afd26b21f1f305"
+  },
+  {
+    "package": "com.android.captiveportallogin",
+    "path": "/system/app/PlatformCaptivePortalLogin/PlatformCaptivePortalLogin.apk",
+    "sha256": "4c3c1af14e394e109ab8ed2faf4b3a656d727fce501018b4fe7dfa2297186266"
+  },
+  {
+    "package": "com.android.se",
+    "path": "/system/app/SecureElement/SecureElement.apk",
+    "sha256": "4e7991e76363980155edebb58c868beb3771b3a2d1020424fdbe4eaf4182f13d"
+  },
+  {
+    "package": "mitv.service",
+    "path": "/system/app/TvService/TvService.apk",
+    "sha256": "ccf1dd14610a52910d02d735a7236e660d101efb35eebe2302f0c1103ed43c06"
+  },
+  {
+    "package": "com.android.wallpaperbackup",
+    "path": "/system/app/WallpaperBackup/WallpaperBackup.apk",
+    "sha256": "10f75d0c944319e9c069feb12039f28ab61140cb3ec2af300b47d36c3de9d6f5"
+  },
+  {
+    "package": "com.xiaomi.mitv.res",
+    "path": "/system/app/mitv-framework-res/mitv-framework-res.apk",
+    "sha256": "9282bbbe27d7c9d38fe049ebbf2b4f9ce986b824e27f2b99a4f0c0bf65d3f2ed"
+  },
+  {
+    "package": "android",
+    "path": "/system/framework/framework-res.apk",
+    "sha256": "9aea67b57003bef8f25d0a4b68e9b4a29a36c2ef6aa542277b49b8f50cab5852"
+  },
+  {
+    "package": "lineageos.platform",
+    "path": "/system/framework/org.lineageos.platform-res.apk",
+    "sha256": "ce1b30a6d45ce61601439ed3f3c3b56c7795109b484ea8e50f1698cbdbde34f7"
+  },
+  {
+    "package": "com.android.backupconfirm",
+    "path": "/system/priv-app/BackupRestoreConfirmation/BackupRestoreConfirmation.apk",
+    "sha256": "58cbf459749665e703394f6662858ebcc892be9c2f1e3585b2538473c17cd0e4"
+  },
+  {
+    "package": "com.android.providers.calendar",
+    "path": "/system/priv-app/CalendarProvider/CalendarProvider.apk",
+    "sha256": "ec6f71f2419b0d0e440d318499e31f8e3841126b0d0b86934c321c0649d86be6"
+  },
+  {
+    "package": "com.android.providers.contacts",
+    "path": "/system/priv-app/ContactsProvider/ContactsProvider.apk",
+    "sha256": "5a2ab8bcf9f3ae61357c91950df9d6285247166f98f3f359e14d2a86b8fd606e"
+  },
+  {
+    "package": "com.android.documentsui",
+    "path": "/system/priv-app/DocumentsUI/DocumentsUI.apk",
+    "sha256": "177733b0404f0160b65dbb09f3db0103730394c30b83302c3b762d92b73bc459"
+  },
+  {
+    "package": "com.android.providers.downloads",
+    "path": "/system/priv-app/DownloadProvider/DownloadProvider.apk",
+    "sha256": "0112434d61445f74662ec6a76c41049030a264355e1a4a9e67a5246bedfa682b"
+  },
+  {
+    "package": "com.android.dynsystem",
+    "path": "/system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk",
+    "sha256": "36d17c3af51e8e9ad9271b49f747b585f9cb9e0ee1427853bafe637658950734"
+  },
+  {
+    "package": "com.android.externalstorage",
+    "path": "/system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk",
+    "sha256": "13130140c64c8900cee6e2e93989655e25b3737f00025f18fa7af7f7597223d3"
+  },
+  {
+    "package": "com.android.location.fused",
+    "path": "/system/priv-app/FusedLocation/FusedLocation.apk",
+    "sha256": "cfabcc2e6b9bca6d41e3830b0cf13d5772ae6f8eca5302dfc3f54efd19317336"
+  },
+  {
+    "package": "com.google.android.packageinstaller",
+    "path": "/system/priv-app/GooglePackageInstaller/GooglePackageInstaller.apk",
+    "sha256": "a487bb2216108bfa94398cb35685de48172e1af83630250f86b53ee5f1f550c3"
+  },
+  {
+    "package": "com.android.networkstack.inprocess",
+    "path": "/system/priv-app/InProcessNetworkStack/InProcessNetworkStack.apk",
+    "sha256": "112892bcb3ac7a617e018637dd05ac05576f1146a00db9aa057ed74418fd6bc8"
+  },
+  {
+    "package": "com.android.inputdevices",
+    "path": "/system/priv-app/InputDevices/InputDevices.apk",
+    "sha256": "90e419494a13a69d619a18ed3301d3baa8ea6d0549235c556965a1daeb00b348"
+  },
+  {
+    "package": "org.lineageos.tvcustomizer",
+    "path": "/system/priv-app/LineageCustomizer/LineageCustomizer.apk",
+    "sha256": "d25a9c34640160dca96412e2c5fd06d24683f0ece4576816240cf6e210c22005"
+  },
+  {
+    "package": "org.lineageos.lineageparts",
+    "path": "/system/priv-app/LineageParts/LineageParts.apk",
+    "sha256": "230eca06922989f1cd4b54c669a564ff81728654ababac2624caf3d1a82ab738"
+  },
+  {
+    "package": "org.lineageos.lineagesettings",
+    "path": "/system/priv-app/LineageSettingsProvider/LineageSettingsProvider.apk",
+    "sha256": "fdc810b344dc9a4aa251ca512d4bbde7ec963db9cbb70ae843bcc1a3d1a494d6"
+  },
+  {
+    "package": "com.android.localtransport",
+    "path": "/system/priv-app/LocalTransport/LocalTransport.apk",
+    "sha256": "f4e18f8fe98491a449afff9c87cb4b3555f87886d11f4bb1328ac2e8ed260d4d"
+  },
+  {
+    "package": "com.android.providers.media",
+    "path": "/system/priv-app/MediaProviderLegacy/MediaProviderLegacy.apk",
+    "sha256": "853a464902d8556377b7ebf53924c5e26e207057aba16475cf51f347cdd5656e"
+  },
+  {
+    "package": "com.mediatek.tvinput",
+    "path": "/system/priv-app/MtkTvInput/MtkTvInput.apk",
+    "sha256": "ea3ffe07d39a6aeb3a70b98be6d1bd1d422bb46f9655f603621c1e7671af730a"
+  },
+  {
+    "package": "org.nino.remotebridge",
+    "path": "/system/priv-app/NinoRemoteBridge/NinoRemoteBridge.apk",
+    "sha256": "ecd4ff27824bd7ffc365638a2ccbc9fc58fe64cedc3f874a791c6d5b72fbee02"
+  },
+  {
+    "package": "com.xiaomi.android.tvsetup.partnercustomizer",
+    "path": "/system/priv-app/NinoRemoteSetup/NinoRemoteSetup.apk",
+    "sha256": "98f646269811cc3de5f25a2c4cb5d97f687bf229c6e5f4c22bd08478431f97d2"
+  },
+  {
+    "package": "com.android.networkstack.permissionconfig",
+    "path": "/system/priv-app/PlatformNetworkPermissionConfig/PlatformNetworkPermissionConfig.apk",
+    "sha256": "5db1fb74e04ea30408a16021cbc8b34b6a74d5ea718ecebf9deff899fb0a7640"
+  },
+  {
+    "package": "com.android.proxyhandler",
+    "path": "/system/priv-app/ProxyHandler/ProxyHandler.apk",
+    "sha256": "b37174c5985667d4c728843bccc3b3b3719e9b3ba9e32fb2c7348a947d940652"
+  },
+  {
+    "package": "com.android.providers.settings",
+    "path": "/system/priv-app/SettingsProvider/SettingsProvider.apk",
+    "sha256": "0af4ddbca9cded528afdd958643049239e2bca8c0f05581a9944778cc77057ce"
+  },
+  {
+    "package": "com.android.sharedstoragebackup",
+    "path": "/system/priv-app/SharedStorageBackup/SharedStorageBackup.apk",
+    "sha256": "a777359ceaec89f98269e1af4d2e86f7ee15b90fc16ec0425eb3a214d041db1d"
+  },
+  {
+    "package": "com.android.shell",
+    "path": "/system/priv-app/Shell/Shell.apk",
+    "sha256": "ed29e8f739fe666514fd5e1c4983be876f27d7be9a7fd7413902bdfec976d114"
+  },
+  {
+    "package": "com.android.soundpicker",
+    "path": "/system/priv-app/SoundPicker/SoundPicker.apk",
+    "sha256": "f0b1eac32bee425c08dc4420e35ab976137508d2785c230975e40ad4f8a7b073"
+  },
+  {
+    "package": "com.android.statementservice",
+    "path": "/system/priv-app/StatementService/StatementService.apk",
+    "sha256": "968a2f3a2c6364ecae63bfcbf98cb16b75aa47b7c3e72b122c2eeba2cc126a7c"
+  },
+  {
+    "package": "com.android.providers.tv",
+    "path": "/system/priv-app/TvProvider/TvProvider.apk",
+    "sha256": "0f98bafebd053b10e14cfcaa51bc4a5185f144fff896249b2bb413b801eacc45"
+  },
+  {
+    "package": "com.android.providers.userdictionary",
+    "path": "/system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk",
+    "sha256": "c84d9bb51c04b6d9fd2fb0d305e2e9776994037fdec878070947bdd212d0fae6"
+  },
+  {
+    "package": "com.android.vpndialogs",
+    "path": "/system/priv-app/VpnDialogs/VpnDialogs.apk",
+    "sha256": "9a23ecb3bf57fe66d7d7860fa3e68688d8cd64092b0d3c5223d105280a66318c"
+  },
+  {
+    "package": "com.google.android.syncadapters.calendar",
+    "path": "/system/product/app/GoogleCalendarSyncAdapter/GoogleCalendarSyncAdapter.apk",
+    "sha256": "862ea3957a4893ca453f37fa0fa9f17711185930d2b5c342541c4e658533616a"
+  },
+  {
+    "package": "com.google.android.tts",
+    "path": "/system/product/app/GoogleTTS/GoogleTTS.apk",
+    "sha256": "6bc0de24afce18fb9fa23ae7c5f29fe6de7d5936933b029f3feff197b3621a3e"
+  },
+  {
+    "package": "com.google.android.inputmethod.latin",
+    "path": "/system/product/app/LatinIMEGoogleTvPrebuilt/LatinIMEGoogleTvPrebuilt.apk",
+    "sha256": "bf3e1db34dad3150d4cc72974bf85eb28d12fda984a9e5ef02aa73896d441a10"
+  },
+  {
+    "package": "org.lineageos.customization",
+    "path": "/system/product/app/LineageThemesStub/LineageThemesStub.apk",
+    "sha256": "5a5dc309b084e3209689bc4e67067639270b5e1a749f4aca925e7080454a1d67"
+  },
+  {
+    "package": "com.android.modulemetadata",
+    "path": "/system/product/app/ModuleMetadata/ModuleMetadata.apk",
+    "sha256": "a58b782c746952fcc023813961683674683d97119a55c96785d685bf284b3271"
+  },
+  {
+    "package": "com.google.android.play.games",
+    "path": "/system/product/app/PlayGamesPano/PlayGamesPano.apk",
+    "sha256": "4371db378847224c0c8c298966eb42af49f890e3b8a626aeabeff7722619085f"
+  },
+  {
+    "package": "com.google.android.trichromelibrary",
+    "path": "/system/product/app/TrichromeLibrary/TrichromeLibrary.apk",
+    "sha256": "14677d12d2cda7601244fba610412660cf554b6889490e231692316b31b8a03c"
+  },
+  {
+    "package": "com.google.android.videos",
+    "path": "/system/product/app/VideosPano/VideosPano.apk",
+    "sha256": "cec72262999775c2bc9b946379fb0acadcf61168134ae11bce99f8de4248a024"
+  },
+  {
+    "package": "com.google.android.webview",
+    "path": "/system/product/app/WebViewGoogle/WebViewGoogle.apk",
+    "sha256": "6b8a87c36655ff6b390f8f74e2e79c3d081efdef3065c1bd2f8443661662aa77"
+  },
+  {
+    "package": "com.google.android.youtube.tv",
+    "path": "/system/product/app/YouTubeLeanback/YouTubeLeanback.apk",
+    "sha256": "c58848411476184454649e1d3eb184bcaa1e221b4e48db822e687fb9faadbb01"
+  },
+  {
+    "package": "com.google.android.youtube.tvmusic",
+    "path": "/system/product/app/YouTubeMusicTVPrebuilt/YouTubeMusicTVPrebuilt.apk",
+    "sha256": "e40af5431dbd85f1e2d135e018740e382ef6e77f333452951969d3df20e3ac89"
+  },
+  {
+    "package": "com.google.android.marvin.talkback",
+    "path": "/system/product/app/talkback/talkback.apk",
+    "sha256": "5e1f1cb9c4ce706e8f3c888a87dcc45a491210f08e0c8427e9bf949e16c5d897"
+  },
+  {
+    "package": "com.android.providers.contacts.auto_generated_rro_product__",
+    "path": "/system/product/overlay/ContactsProvider__auto_generated_rro_product.apk",
+    "sha256": "5705e3175e4641d0517cf1f439477e49f289b9b9e9f3155e555b0b31ad2b2605"
+  },
+  {
+    "package": "DisplayCutoutEmulationEmu01Overlay",
+    "path": "/system/product/overlay/DisplayCutoutEmulationEmu01/DisplayCutoutEmulationEmu01Overlay.apk",
+    "sha256": "c807fd6bdbe9d86c5dfc3e30b6cd1011adad1de70db9cc53e482d1d7bcdfee7c"
+  },
+  {
+    "package": "com.android.networkstack.tethering.emulator",
+    "path": "/system/product/overlay/EmulatorTetheringConfigOverlay.apk",
+    "sha256": "da0535b1be5f874ebeb9fe5497ce38d2ec045ea90ff50d7a0b1044cc74c76aec"
+  },
+  {
+    "package": "com.google.android.overlay.modules.ext.services",
+    "path": "/system/product/overlay/GoogleExtServicesConfigOverlay.apk",
+    "sha256": "e26dd90f8b815af165e633222de464edb151bb483f1180ad4145a60938ecc578"
+  },
+  {
+    "package": "com.google.android.overlay.modules.permissioncontroller.forframework",
+    "path": "/system/product/overlay/GooglePermissionControllerFrameworkOverlay.apk",
+    "sha256": "48bac09cc43505242121f16b2aede4a420358df53a0a4afffa067a59b8386eee"
+  },
+  {
+    "package": "com.google.android.overlay.modules.permissioncontroller",
+    "path": "/system/product/overlay/GooglePermissionControllerOverlay.apk",
+    "sha256": "b2cc77726282acbb49e20660c2be4df3d0bccb3ead7b767e8ffb0feac6cdc36a"
+  },
+  {
+    "package": "com.google.android.tungsten.setupwraith.lineageoverlay",
+    "path": "/system/product/overlay/LineageGoogleSetupWraithOverlay/LineageGoogleSetupWraithOverlay.apk",
+    "sha256": "68050f895ef2988133664ecd70ffccd0fc051046da85accc0eb390f80db45f74"
+  },
+  {
+    "package": "com.google.android.tungsten.setupwraith.pairing.lineageoverlay",
+    "path": "/system/product/overlay/LineageGoogleSetupWraithPairingOverlay/LineageGoogleSetupWraithPairingOverlay.apk",
+    "sha256": "d7d1a7c3f192458ebdfdcca254dacb7cc622a9876a34705ec76a54a9b6217feb"
+  },
+  {
+    "package": "com.android.internal.systemui.navbar.twobutton",
+    "path": "/system/product/overlay/NavigationBarMode2Button/NavigationBarMode2ButtonOverlay.apk",
+    "sha256": "e8c7cafc804db8805e9307bbf75ad4c2ea9632039530b2031b019f8b4519248f"
+  },
+  {
+    "package": "org.nino.wifi.compat019",
+    "path": "/system/product/overlay/NinoWifiCompat019/NinoWifiCompat019.apk",
+    "sha256": "ea1b74cf1df4503cd034238da6e42bc1df01319807dc39eb28a9ea64ea10e9a8"
+  },
+  {
+    "package": "com.android.providers.settings.auto_generated_rro_product__",
+    "path": "/system/product/overlay/SettingsProvider__auto_generated_rro_product.apk",
+    "sha256": "3b73a3434d313ed3b7b262fb845c6d48ee06017ac877be015a2ca792c6abe659"
+  },
+  {
+    "package": "android.auto_generated_rro_product__",
+    "path": "/system/product/overlay/framework-res__auto_generated_rro_product.apk",
+    "sha256": "0c49c6319c650ac55ff6522ce12e33ff11cdb5188174274e7be978fa8af19ba8"
+  },
+  {
+    "package": "lineageos.platform.auto_generated_rro_product__",
+    "path": "/system/product/overlay/org.lineageos.platform-res__auto_generated_rro_product.apk",
+    "sha256": "d882f6d0e91325ba35077f6b5ebb716f4646770c78ac2747f8edb2a37d7a0508"
+  },
+  {
+    "package": "com.google.android.apps.mediashell",
+    "path": "/system/product/priv-app/AndroidMediaShell/base.apk",
+    "sha256": "6bd6b3e885e61682f73527d5de4d38744c3335a4e49c8723dfb2348b113362e6"
+  },
+  {
+    "package": "com.google.android.apps.mediashell",
+    "path": "/system/product/priv-app/AndroidMediaShell/split_cast_browser.apk",
+    "sha256": "07686bbd9c864127d2a646caede0f18c7722b4e66a69da66909f723c7f5b3a1c"
+  },
+  {
+    "package": "com.google.android.apps.mediashell",
+    "path": "/system/product/priv-app/AndroidMediaShell/split_cast_browser.config.uk.apk",
+    "sha256": "e0a7644fbc1529bc630699d3034a2f1b48f3315b669f58937572dd4806e3fd43"
+  },
+  {
+    "package": "com.google.android.apps.mediashell",
+    "path": "/system/product/priv-app/AndroidMediaShell/split_config.uk.apk",
+    "sha256": "61a40a0b9d0b4f9cae2eee2f3aae6d3a0616ef01a2d84824b8492d1b67aab0bc"
+  },
+  {
+    "package": "com.google.android.tv.remote.service",
+    "path": "/system/product/priv-app/AtvRemoteService/AtvRemoteService.apk",
+    "sha256": "7dfc52605eeb46b353349a88852096dcaa3f7b74efd8e1a0ea8e20a3781f21d3"
+  },
+  {
+    "package": "com.google.android.backdrop",
+    "path": "/system/product/priv-app/Backdrop/Backdrop.apk",
+    "sha256": "8bee8b27764468013e1f03397e2daac1180fa0c53fe6c6be49208ac5883fd3e4"
+  },
+  {
+    "package": "com.android.tv",
+    "path": "/system/product/priv-app/LiveTv/LiveTv.apk",
+    "sha256": "88f1baf7a6b87bb5d03768a427e25c26ba48483e90dbeae2fd7a16b943ce5604"
+  },
+  {
+    "package": "com.google.android.gms",
+    "path": "/system/product/priv-app/PrebuiltGmsCorePano/PrebuiltGmsCorePano.apk",
+    "sha256": "d44255ff3baf7c42723d276b5431fe3c80ecdb694adab96a6ef8d11ce527604c"
+  },
+  {
+    "package": "com.android.settings.intelligence",
+    "path": "/system/product/priv-app/SettingsIntelligence/SettingsIntelligence.apk",
+    "sha256": "a7906d20ba9d3fff06bc184baed53afb399099bd87d983abf37898c5194f84af"
+  },
+  {
+    "package": "com.google.android.tungsten.setupwraith",
+    "path": "/system/product/priv-app/SetupWraithPrebuilt/SetupWraithPrebuilt.apk",
+    "sha256": "f378afbbf85a323c8c3220dd69cbad57d34eab676f77bb0659581b38181fe20a"
+  },
+  {
+    "package": "com.google.android.apps.nbu.smartconnect.tv",
+    "path": "/system/product/priv-app/SmartConnectTV/SmartConnectTV.apk",
+    "sha256": "bfccec3b489ba613f2babcc8290602dd92f06a75df572cd0b141dc7b450ffe8e"
+  },
+  {
+    "package": "com.google.android.sss.authbridge",
+    "path": "/system/product/priv-app/SssAuthbridgePrebuilt/SssAuthbridgePrebuilt.apk",
+    "sha256": "dc32414616d9bc3ed780efe75bc139ac8343d6b723083699ca60c34495a89191"
+  },
+  {
+    "package": "com.google.android.tvlauncher",
+    "path": "/system/product/priv-app/TVLauncher/TVLauncher.apk",
+    "sha256": "d3d1b4938dbc9d2bb18a6ebe4e8a6190e315c02ed9bc3ce0c951f1b1c8e3bd75"
+  },
+  {
+    "package": "com.android.vending",
+    "path": "/system/product/priv-app/Tubesky/Tubesky.apk",
+    "sha256": "1d0a5bf382f2367a16ec629e76dc688568459956dc2654a92a47878987b069f9"
+  },
+  {
+    "package": "com.google.android.tv.frameworkpackagestubs",
+    "path": "/system/system_ext/app/FrameworkPackageStubs/FrameworkPackageStubs.apk",
+    "sha256": "8eb73f74b8813fdee018b9d37525a05144fb7456a61ca0d80bce2b2d145f0521"
+  },
+  {
+    "package": "com.android.emulator.radio.config",
+    "path": "/system/system_ext/priv-app/EmulatorRadioConfig/EmulatorRadioConfig.apk",
+    "sha256": "47cce3cefc9a1dbb4334a0665247263e2abf207bf606c65e529cfee136f14b43"
+  },
+  {
+    "package": "com.google.android.onetimeinitializer",
+    "path": "/system/system_ext/priv-app/GoogleOneTimeInitializer/GoogleOneTimeInitializer.apk",
+    "sha256": "655965a55bcfb79526f1975919bc3de56fff23301f99d45d0e5581be137c250b"
+  },
+  {
+    "package": "com.google.android.partnersetup",
+    "path": "/system/system_ext/priv-app/GooglePartnerSetup/GooglePartnerSetup.apk",
+    "sha256": "837fa2133d70f5c7b3515f8d03aa5d9f3aa5c8a68f66a0b386382b434742f238"
+  },
+  {
+    "package": "com.google.android.gsf",
+    "path": "/system/system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk",
+    "sha256": "cff3cb20565a33601bfdc537f3da0823645331cd48ba46447e4cd82a0c0e3394"
+  },
+  {
+    "package": "org.lineageos.setupwizard",
+    "path": "/system/system_ext/priv-app/LineageSetupWizard/LineageSetupWizard.apk",
+    "sha256": "6de234fcb0ef5dd7fe4c75b917d183b16c74dd9e4af8a03ed568b369c500ba50"
+  },
+  {
+    "package": "org.protonaosp.deviceconfig",
+    "path": "/system/system_ext/priv-app/SimpleDeviceConfig/SimpleDeviceConfig.apk",
+    "sha256": "f4c26f8f71018d18aa90fcb289c09486f0db4c8ae63e23b7d78aab9ba1ebc6d2"
+  },
+  {
+    "package": "com.android.systemui",
+    "path": "/system/system_ext/priv-app/SystemUI/SystemUI.apk",
+    "sha256": "3dcb640892cf78166043026988eafe3e06e4e5941de4126765c60f4e5979bb07"
+  },
+  {
+    "package": "com.android.wallpaper",
+    "path": "/system/system_ext/priv-app/ThemePicker/ThemePicker.apk",
+    "sha256": "d6187dbcf6397bf8d117a21f1a7ea1d3a9dcb70db9fccfa1cd1b04c252066003"
+  },
+  {
+    "package": "com.android.tv.settings",
+    "path": "/system/system_ext/priv-app/TwoPanelSettingsOverlay/TwoPanelSettingsOverlay.apk",
+    "sha256": "026302730439141289657f73f1071f892eaadcca9b6e4e475ab053ea54b38776"
+  }
+]
